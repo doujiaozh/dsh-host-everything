@@ -17,3 +17,20 @@ Thumbs.db
 
 # local config (kept out of git; copy hosts.example.js over it)
 config/hosts.config.js
+desktop.ini
+*.tmp
+*.bak
+*.swp
+*.exe
+.env
+.env.*
+!.env.example
+*.iml
+build/
+out/
+.next/
+coverage/
+.npm/
+.pnpm-store/
+yarn-error.log
+*.tgz
